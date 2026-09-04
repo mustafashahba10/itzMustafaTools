@@ -43,7 +43,7 @@ print(Fore.GREEN + r'''
    /|   |   |\   < Please be aware.                >
   / |   |   | \   ---------------------------------
  /  |___|___|  \
-starting nucls power in 3 seconds''')
+starting nuclear bomb in 3 seconds''')
 time.sleep(2)
 os.system("cls")
 print(Fore.GREEN + r'''
@@ -56,7 +56,7 @@ print(Fore.GREEN + r'''
    /|   |   |\   < Please be aware.                >
   / |   |   | \   ---------------------------------
  /  |___|___|  \
-starting nucls power in 2 seconds''')
+starting nuclear bomb in 2 seconds''')
 time.sleep(2)
 os.system("cls")
 print(Fore.GREEN + r'''
@@ -69,7 +69,7 @@ print(Fore.GREEN + r'''
    /|   |   |\   < Please be aware.                >
   / |   |   | \   ---------------------------------
  /  |___|___|  \
-starting nucls power in 1 seconds''')
+starting nuclear bomb in 1 seconds''')
 time.sleep(2)
 os.system("cls")
 print(Fore.GREEN + r"IF it ask for password enter your linux password")
